@@ -1,5 +1,3 @@
-# Contributing Guidelines
- 
 If you would like to become an active contributor to this project please read the following guidelines. Contributors are not only welcomed, they are wanted! I don't want to do this project entirely on my own.
 
 In general, if it's going to take a long time to review a PR, we'll likely request you break it up.
@@ -12,7 +10,7 @@ Please, please please please do not open issues for general support questions as
 
 ## Fixing Typos
 
-Typos are embarrasing! Most PR's that fix typos will be accepted. In order to make it easier to review the PR, please narrow the focus instead of sending a huge PR of fixes.
+Typos are embarrassing! Most PR's that fix typos will be accepted. In order to make it easier to review the PR, please narrow the focus instead of sending a huge PR of fixes.
 
 ## Think You've Found a Bug?
 
@@ -45,7 +43,7 @@ Also do your best to factor commits appropriately, i.e not too large with unrela
 
 ## DO's & DON'Ts
 
-- **DO** follow the coding style described in the [Developer Guide](developer-guide.md)
+- **DO** follow the coding style described in the [Developer Guide](Developer-Guide)
 - **DO** follow the same project and test structure as the existing project
 - **DO** include tests when adding new functionality and features. When fixing bugs, start with adding a test that highlights how the current behavior is broken.
 - **DO** keep discussions focused. When a new or related topic comes up it's often better to create new issue than to side track the conversation.
