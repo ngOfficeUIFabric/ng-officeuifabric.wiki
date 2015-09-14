@@ -1,4 +1,4 @@
-# Contributing Guidlines
+# Contributing Guidelines
  
 If you would like to become an active contributor to this project please read the following guidelines. Contributors are not only welcomed, they are wanted! I don't want to do this project entirely on my own.
 
