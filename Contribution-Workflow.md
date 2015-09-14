@@ -1,5 +1,3 @@
-# Contribution Workflow
-
 You can contribute to this repo with issues & PRs. Simply filing issues for problem you encounter is a great way to contribute. Contributing bug fixes & features is greatly appreciated!
 
 ## Getting Started
