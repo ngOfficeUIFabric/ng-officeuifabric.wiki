@@ -8,7 +8,7 @@ Make sure you join the project chat & community by joining the open Slack team: 
 
 We want help! A lot of it! This project is intended to be a community effort and everyone is welcome. In an effort to create a quality product with many contributions there are a few guidelines you should follow.
 
-The [Contribution Guide](Contributing-Guide) & [Contribution Workflow](Contribution-Workflow) describe all the information prospective contributors to the project will need. The guide explains the overall process & guidelines while the workflow explains how you should go about contributing to the project.
+The [Contribution Guide](Contribution-Guide) & [Contribution Workflow](Contribution-Workflow) describe all the information prospective contributors to the project will need. The guide explains the overall process & guidelines while the workflow explains how you should go about contributing to the project.
 
 ## Developer Guide
 
