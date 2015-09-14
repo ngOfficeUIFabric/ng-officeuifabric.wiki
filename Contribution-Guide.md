@@ -22,25 +22,6 @@ If you don't provide reproduction steps, your issue can't be investigated. If yo
 
 To submit a big or issue, use the [Issues](/ngOfficeUIFabric/ng-officeuifabric/issues) list for this repo.
 
-## Commit Messages
-
-Please format commit messages as follows (based on this [excellent post](http://chris.beams.io/posts/git-commit/)):
-
-```
-Summarize change in 50 characters or less
-
-Provide more detail after the first line. Leave one blank line below the
-summary and wrap all lines at 72 characters or less.
-
-If the change fixes an issue, leave another blank line after the final
-paragraph and indicate which issue is fixed in the specific format
-below.
-
-Fix #42
-```
-
-Also do your best to factor commits appropriately, i.e not too large with unrelated things in the same commit, and not too small with the same small change applied N times in N different commits. If there was some accidental reformatting or whitespace changes during the course of your commits, please rebase them away before submitting the PR.
-
 ## DO's & DON'Ts
 
 - **DO** follow the coding style described in the [Developer Guide](Developer-Guide)
