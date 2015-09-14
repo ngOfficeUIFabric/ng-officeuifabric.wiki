@@ -1,4 +1,4 @@
-This describes the guidelines developers should follow when making contributions to this repo.  
+This describes the guidelines developers should follow when making contributions to this repo.
 
 ## Development Tasks
 
@@ -9,6 +9,20 @@ $ gulp
 ```
 
 Refer to the `gulpfile.js` for a description of each task as each is commented with [jsdoc](http://usejsdoc.org/) descriptions.
+
+## Commit Messages
+
+Do your best to factor commits appropriately, i.e not too large with unrelated things in the same commit, and not too small with the same small change applied N times in N different commits. If there was some accidental reformatting or whitespace changes during the course of your commits, please rebase them away before submitting the PR.
+
+We follow a strict commit message format guideline. This is to ensure each commit is quickl & easily understood and will facilitate the automatic generation of a good changelog.
+
+> details todo
+
+## Versioning
+
+We use [semver](http://semver.org/) for versioning with one exception: the goal is to march to 1.0.0 which means this project has complete component & theming coverage with the Office UI Fabric 1.0.0 release.
+
+With each new component, we'll bump the minor version and with each bug fix / patch we'll bump the patch version.
 
 ## Coding Style
 
